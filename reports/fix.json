@@ -1,0 +1,7511 @@
+{
+  "site": "https://hikvision.cctvs.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/about/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/10/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/11/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/12/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/13/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/14/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/15/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/16/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/17/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/18/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/19/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/2/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/20/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/21/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/22/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/23/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/24/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/25/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/26/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/27/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/28/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/29/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/3/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/30/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/31/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/32/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/33/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/34/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/35/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/36/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/37/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/38/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/39/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/4/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/40/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/41/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/42/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/43/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/44/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/45/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/46/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/47/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/48/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/49/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/5/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/6/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/7/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/8/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/9/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/contact/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 73,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-besar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-singkil",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-tamiang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-aceh-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-agam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-alor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ambon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-asahan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-asmat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-badung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-balangan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-balikpapan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banda-aceh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bandar-lampung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bandung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bandung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banggai-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banggai-laut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banggai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangka-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangka-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangka-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangkalan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bangli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banjar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banjarbaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banjarmasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banjarnegara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bantaeng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bantul",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banyuasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banyumas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-banyuwangi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-barito-kuala",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-barito-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-barito-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-barito-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-barru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-batam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-batang-hari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-batang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-batu-bara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-batu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bau-bau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bekasi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-belitung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-belitung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-belu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bener-meriah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkalis",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkayang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkulu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkulu-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkulu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bengkulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-berau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-biak-numfor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bima",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-binjai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bintan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bireuen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bitung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-blitar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-blora",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-boalemo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bogor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bojonegoro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bolaang-mongondow-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bolaang-mongondow-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bolaang-mongondow-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bolaang-mongondow",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bombana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bondowoso",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bone-bolango",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bone",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bontang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-boven-digoel",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-boyolali",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-brebes",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bukittinggi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buleleng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bulukumba",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bulungan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-bungo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buol",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buru-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buton-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buton-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buton-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-buton",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ciamis",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-cianjur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-cilacap",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-cilegon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-cimahi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-cirebon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-dairi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-deiyai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-deli-serdang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-demak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-denpasar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-depok",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-dharmasraya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-dogiyai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-dompu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-donggala",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-dumai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-empat-lawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ende",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-enrekang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-fakfak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-flores-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-garut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gayo-lues",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gianyar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gorontalo-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gorontalo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gowa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gresik",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-grobogan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gunung-kidul",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gunung-mas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-gunungsitoli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-halmahera-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-halmahera-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-halmahera-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-halmahera-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-halmahera-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-hulu-sungai-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-hulu-sungai-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-hulu-sungai-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-humbang-hasundutan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-indragiri-hilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-indragiri-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-indramayu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-intan-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jakarta-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jakarta-pusat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jakarta-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jakarta-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jakarta-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jambi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jayapura",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jayawijaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jember",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jembrana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jeneponto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jepara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jogja",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-jombang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kaimana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kampar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kapuas-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kapuas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-karanganyar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-karangasem",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-karawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-karimun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-karo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-katingan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kaur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kayong-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kebumen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kediri",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-keerom",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kendal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kendari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepahiang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-anambas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-aru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-mentawai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-meranti",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-sangihe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-selayar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-seribu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-sula",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-talaud",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kepulauan-yapen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kerinci",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ketapang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-klaten",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-klungkung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kolaka-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kolaka-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kolaka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-konawe-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-konawe-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-konawe-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-konawe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kotabaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kotamobagu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kotawaringin-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kotawaringin-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kuantan-singingi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kubu-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kudus",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kulon-progo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kuningan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kupang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kutai-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kutai-kartanegara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-kutai-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-labuhanbatu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-labuhanbatu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-labuhanbatu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lahat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lamandau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lamongan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lampung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lampung-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lampung-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lampung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lampung-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-landak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-langkat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-langsa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lanny-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lebak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lebong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lembata",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lhokseumawe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lima-puluh-kota",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lingga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lombok-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lombok-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lombok-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lombok-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lubuk-linggau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-lumajang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-luwu-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-luwu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-luwu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-madiun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-magelang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-magetan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mahakam-ulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-majalengka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-majene",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-makassar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-malaka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-malang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-malinau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-maluku-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-maluku-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-maluku-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mamasa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mamberamo-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mamberamo-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mamuju-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mamuju",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manado",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mandailing-natal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manggarai-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manggarai-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manggarai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manokwari-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-manokwari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mappi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-maros",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mataram",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-maybrat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-medan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-melawi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mempawah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-merangin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-merauke",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mesuji",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-metro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mimika",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-minahasa-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-minahasa-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-minahasa-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-minahasa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-mojokerto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-morowali-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-morowali",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-muara-enim",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-muaro-jambi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-muko-muko",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-muna-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-muna",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-murung-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-musi-banyuasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-musi-rawas-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-musi-rawas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nabire",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nagan-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nagekeo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-natuna",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nduga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ngada",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nganjuk",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ngawi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nias-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nias-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nias-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nias",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-nunukan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ogan-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ogan-komering-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ogan-komering-ulu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ogan-komering-ulu-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ogan-komering-ulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pacitan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang-lawas-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang-lawas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang-panjang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang-pariaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang-sidempuan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-padang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pagar-alam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pakpak-bharat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-palangka-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-palembang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-palopo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-palu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pamekasan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pandeglang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pangandaran",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pangkajene-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pangkal-pinang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-paniai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-parepare",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pariaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-parigi-moutong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pasaman-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pasaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pasangkayu-mamuju-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-paser",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pasuruan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pati",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-payakumbuh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pegunungan-arfak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pegunungan-bintang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pekalongan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pekanbaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pelalawan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pemalang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pematang-siantar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-penajam-paser-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-penukal-abab-lematang-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pesawaran",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pesisir-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pesisir-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pidie-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pidie",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pinrang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pohuwato",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-polewali-mandar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ponorogo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pontianak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-poso",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-prabumulih",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pringsewu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-probolinggo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pulang-pisau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pulau-morotai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-pulau-taliabu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-puncak-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-puncak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-purbalingga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-purwakarta",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-purworejo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-raja-ampat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-rejang-lebong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-rembang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-rokan-hilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-rokan-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-rote-ndao",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sabang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sabu-raijua",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-salatiga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-samarinda",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sambas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-samosir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sampang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sanggau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sarmi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sarolangun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sawah-lunto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sekadau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-seluma",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-semarang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-seram-bagian-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-seram-bagian-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-serang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-serdang-bedagai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-seruyan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-siak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sibolga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sidenreng-rappang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sidoarjo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sigi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sijunjung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sikka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-simalungun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-simeulue",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-singkawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sinjai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sintang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-situbondo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sleman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-solok-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-solok",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-soppeng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sorong-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sorong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sragen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-subang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-subulussalam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sukabumi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sukamara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sukoharjo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumba-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumba-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumba-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumba-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumbawa-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumbawa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumedang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sumenep",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-sungaipenuh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-supiori",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-surabaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-surakarta",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tabalong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tabanan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-takalar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tambrauw",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tana-tidung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tana-toraja",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanah-bumbu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanah-datar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanah-laut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tangerang-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tangerang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanggamus",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanjung-balai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanjung-jabung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanjung-jabung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tanjung-pinang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tapanuli-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tapanuli-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tapanuli-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tapin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tarakan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tasikmalaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tebing-tinggi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tebo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tegal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-teluk-bintuni",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-teluk-wondama",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-temanggung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-ternate",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tidore-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-timor-tengah-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-timor-tengah-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-toba-samosir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tojo-una-una",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-toli-toli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tolikara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tomohon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-toraja-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-trenggalek",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tual",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tuban",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tulang-bawang-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tulang-bawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-tulungagung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-wajo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-wakatobi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-waropen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-way-kanan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-wonogiri",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-wonosobo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-yahukimo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/paket-cctv-hikvision-yalimo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
